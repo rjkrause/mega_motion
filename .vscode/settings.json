@@ -1,7 +1,7 @@
 {
     "idf.currentSetup": "C:\\esp\\v6.1\\esp-idf",
     "idf.openOcdConfigs": [
-        "board/esp32s3-builtin.cfg"
+        "board/esp32c3-builtin.cfg"
     ],
     "idf.customExtraVars": {},
     "clangd.path": "C:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
@@ -10,5 +10,6 @@
       "--query-driver=**",
       "--compile-commands-dir=c:\\PyBot_v2\\mega_motion\\build"
     ],
-    "idf.flashType": "JTAG"
+    "idf.flashType": "JTAG",
+    "idf.port": "COM11"
 }
